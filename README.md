@@ -1,15 +1,6 @@
-# BMIS 235 · HTML-3 · Links + CSS: Your Own Site
+# HTML-4: YOUR SITE NAME
+**By:** Bella Gasca (igasca)
+**Live site:** YOUR LIVE LINK
 
-**Name:** YOUR NAME
-**GU username:** YOUR-GU-USERNAME
-
-My live page: https://YOUR-GITHUB-USERNAME.github.io/bmis235-html-3/
-
-Instructions: https://gu-27.github.io/html-module/html-3.html
-
-## What's in this folder
-
-- `index.html` — your home page (keep this name)
-- `page1.html`, `page2.html`, `page3.html` — rename these to your own page names
-- `styles.css` — your brand: one file that styles every page linked to it
-- `img/` — your menu images (replace these with the ones you make in Excel)
+## My path
+Path 1 · I chose to create a page for my roommates because all three of them are leaving for Florence in the spring and I thought an obituary would be a funny way to commemorate our time living together! I picked to do this by hand because I was proud of the work that I had done and I wanted this to feel authentic. Likewise, I felt a sentimental value in making this project so it felt weird just having AI do this for me. 
