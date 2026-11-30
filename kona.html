@@ -23,27 +23,47 @@
      ===================================================================== -->
 <nav>
     <a href="index.html"><img src="img/dussault212.png" alt="Dussault212"></a>
-    <a href="kennedy.html"><img src="img/kennedy.png" alt="Kennedy"></a>
+    <a href="kona.html"><img src="img/kona.png" alt="Kona"></a>
     <a href="gemma.html"><img src="img/gemma.png" alt="Gemma"></a>
     <a href="amy.html"><img src="img/amy.png" alt="Amy"></a>
-  <style>
-          .roommate-photo {
-  display: block;
-  width: 200px;
-  height: 250px;
-  object-fit: cover;
-  margin: 20px auto;
-  border: 2px solid black;
+<!-- CARDS: three boxes side by side -->
+<div class="blk-cards">
+    <div class="blk-card">
+        <img src="img/sample-1.jpg" alt="Describe photo 1">
+        <h3>Susie</h3>
+        <p>Studies finance. Runs before sunrise.</p>
+    </div>
+    <div class="blk-card">
+        <img src="img/sample-2.jpg" alt="Describe photo 2">
+        <h3>Alex</h3>
+        <p>Studies marketing. Cooks every Sunday.</p>
+    </div>
+    <div class="blk-card">
+        <img src="img/sample-3.jpg" alt="Describe photo 3">
+        <h3>Jordan</h3>
+        <p>Studies MIS. Owns 40 plants.</p>
+    </div>
+  /* CARDS */
+.blk-cards {
+    display: flex;
+    flex-wrap: wrap;             /* lets the cards stack on a phone */
+    gap: 20px;
+    justify-content: center;
+    margin: 30px auto;
+    max-width: 900px;
 }
-    </style>
-</nav>
-
-
-<h1>Kennedy</h1>
-<p>🪦Here lies, Kennedy Gaul, a gymnast-squishy enthusiast🪦</p>
-        <img src="img/kennedy.jpg" alt="Kennedy" class="roommate-photo">
-<p>Kenny, you always knows how to make me laugh, whether its by busting out a random handstand or just making the most out of pocket joke followed by her cute little giggle. She is truly the sunshine in our home, always putting a smile on our faces just by her presence. I am going to miss her tangents and love for squishies. Kenny, thank you for being so freaking loveable and kind. </p>
-
+.blk-card {
+    flex: 1 1 240px;
+    background-color: white;
+    border: 2px solid #dddddd;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+}
+.blk-card img { width: 100%; height: 160px; object-fit: cover; }
+.blk-card h3 { margin: 14px 0 6px 0; }
+.blk-card p { margin: 0 16px 18px 16px; }
+</div>
 <!-- Footer: fill in your name -->
 <footer>Built by Bella Gasca &middot; BMIS 235</footer>
 
