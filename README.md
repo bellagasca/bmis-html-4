@@ -3,4 +3,4 @@
 **Live site:** YOUR LIVE LINK
 
 ## My path
-Path 1 · I chose to create a page for my roommates because all three of them are leaving for Florence in the spring and I thought an obituary would be a funny way to commemorate our time living together! I picked to do this by hand because I was proud of the work that I had done and I wanted this to feel authentic. Likewise, I felt a sentimental value in making this project so it felt weird just having AI do this for me. 
+Path 1 · I chose to create a website all about my dog, Kona. She is the cutest thing in the whole world and I love her so very much. I chose to do this assignment by hand because I did not want to pay for Claude. I also wanted to be able to say that I built this by hand, so thus I did. 
