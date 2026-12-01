@@ -276,13 +276,11 @@ footer {
     .blk-gallery img {
         height: 140px;
     }
-}
-.roommate-photo {
+.home-photo {
     display: block;
-    width: 200px;
-    height: 250px;
+    width: 150px;
+    height: 150px;
     object-fit: cover;
     margin: 20px auto;
-    border: 2px solid black;
     border-radius: 10px;
 }
