@@ -309,3 +309,16 @@ footer {
 .blk-gallery figure:nth-child(2) img {
     object-position: center 30%;
 }
+
+/* KONA PHOTOS - SHOW FULL IMAGE */
+.blk-card img.roommate-photo {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    height: 250px;
+    object-fit: contain;
+    object-position: center;
+    margin: 15px auto;
+    border: 2px solid black;
+    border-radius: 10px;
+}
