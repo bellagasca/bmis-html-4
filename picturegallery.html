@@ -12,8 +12,24 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Picture Gallery</title>
 
-    <!-- Connects the page to the stylesheet -->
     <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .blk-gallery img {
+            width: 100%;
+            max-width: 250px;
+            height: 250px;
+            object-fit: cover;
+            display: block;
+            margin: 0 auto;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+
+        .blk-gallery figure {
+            text-align: center;
+        }
+    </style>
 </head>
 
 <body>
@@ -23,12 +39,15 @@
         <a href="index.html">
             <img src="img/home.png" alt="Home">
         </a>
+
         <a href="kona.html">
             <img src="img/meetkona.png" alt="Kona">
         </a>
+
         <a href="faq.html">
             <img src="img/faq.png" alt="FAQ">
         </a>
+
         <a href="picturegallery.html">
             <img src="img/picturegallery.png" alt="Picture Gallery">
         </a>
@@ -42,6 +61,7 @@
 
     <!-- GALLERY -->
     <div class="blk-gallery">
+
         <figure>
             <img src="img/sample-1.jpg" alt="Move-in day">
             <figcaption>Move-in day</figcaption>
@@ -56,10 +76,13 @@
             <img src="img/sample-3.jpg" alt="Game night">
             <figcaption>Game night</figcaption>
         </figure>
+
     </div>
 
     <!-- FOOTER -->
-    <footer>Built by Bella Gasca &middot; BMIS 235</footer>
+    <footer>
+        Built by Bella Gasca &middot; BMIS 235
+    </footer>
 
 </body>
 </html>
