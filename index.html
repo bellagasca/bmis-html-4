@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <!--
   Author: Bella Gasca
@@ -5,56 +6,97 @@
   Course: BMIS 235 - HTML-3
 -->
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="author" content="Bella Gasca">
-<title>Kona Gasca</title>
 
-<!-- this one line connects the page to the stylesheet -->
-<link rel="stylesheet" href="styles.css">
+<head>
+    <meta charset="utf-8">
+    <meta name="author" content="Bella Gasca">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kona Gasca</title>
+
+    <!-- Connects the page to the stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Banner styling -->
+    <style>
+        .blk-banner {
+            text-align: center;
+            background-color: #2b5d8c;
+            color: white;
+            padding: 60px 20px;
+            margin: 20px auto;
+            border-radius: 12px;
+        }
+
+        .blk-banner h2 {
+            font-size: 40px;
+            margin: 0 0 10px 0;
+        }
+
+        .blk-banner p {
+            font-size: 20px;
+            margin: 0 auto 24px auto;
+        }
+
+        .blk-button {
+            display: inline-block;
+            background-color: white;
+            color: #2b5d8c;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .blk-button:hover {
+            background-color: #eeeeee;
+        }
+    </style>
 </head>
+
 <body>
 
-<!-- ===== MENU ============================================================
-     The menu is four links. Each link wraps an image instead of words.
-     Build it once on this page, check that every link works,
-     then copy the whole <nav> block and paste it over the menu on the
-     other three pages, so every page has the exact same menu.
-     ===================================================================== -->
-<nav>
-    <a href="index.html"><img src="img/home.png" alt="Home"></a>
-    <a href="kona.html"><img src="img/meetkona.png" alt="Kona"></a>
-    <a href="faq.html"><img src="img/faq.png" alt="FAQ"></a>
-    <a href="picturegallery.html"><img src="img/picturegallery.png" alt="Picture Gallery"></a>
-  <style>
-    }
-.blk-banner h2 { font-size: 40px; margin: 0 0 10px 0; }
-.blk-banner p { font-size: 20px; margin: 0 auto 24px auto; }
-.blk-button {
-    display: inline-block;
-    background-color: white;
-    color: #2b5d8c;              /* same brand color */
-    padding: 12px 24px;
-    border-radius: 8px;
-    font-weight: bold;
-    text-decoration: none;
-}
-    </style>
-</nav>
+    <!-- Navigation menu -->
+    <nav>
+        <a href="index.html">
+            <img src="img/home.png" alt="Home">
+        </a>
 
-<!-- BANNER: big opening section -->
-<section class="blk-banner">
-    <h2>Meet Kona</h2>
-    <p>Adorable, Cuddly, and just so perfect</p>
-    <a class="blk-button" href="kona.html">Kona</a>
-</section>
+        <a href="kona.html">
+            <img src="img/meetkona.png" alt="Meet Kona">
+        </a>
 
+        <a href="faq.html">
+            <img src="img/faq.png" alt="FAQ">
+        </a>
 
-     ===================================================================== -->
-<div class="showcase"></div>
+        <a href="picturegallery.html">
+            <img src="img/picturegallery.png" alt="Picture Gallery">
+        </a>
+    </nav>
 
-<!-- Footer: fill in your name -->
-<footer>Built by Bella Gasca &middot; BMIS 235</footer>
+    <!-- Main welcome banner -->
+    <main>
+
+        <section class="blk-banner">
+            <h2>Meet Kona</h2>
+            <p>Adorable, Cuddly, and just so perfect!</p>
+
+            <a class="blk-button" href="kona.html">
+                Meet Kona
+            </a>
+        </section>
+
+        <!-- Showcase section -->
+        <div class="showcase">
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        Built by Bella Gasca &middot; BMIS 235
+    </footer>
 
 </body>
 </html>
