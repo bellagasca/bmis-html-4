@@ -1,13 +1,19 @@
-/* =====================================================================
-   styles.css  ·  YOUR BRAND
-   ---------------------------------------------------------------------
-   This one file is your brand guide. Every page that links to it gets
-   the same font, the same colors and the same spacing.
-   Change a color here once, and every page changes.
 
-   Use the same font and colors you picked for your Excel menu images,
-   so the menu and the pages look like one brand.
+/* =====================================================================
+   styles.css
+   Author: Bella Gasca
+   Course: BMIS 235 - HTML-3
+   Website: Kona Gasca
    ===================================================================== */
+
+
+/* =========================
+   GENERAL PAGE STYLING
+   ========================= */
+
+* {
+    box-sizing: border-box;
+}
 
 body {
     font-family: Georgia, "Aptos Narrow (Body)", serif;
@@ -15,23 +21,53 @@ body {
     color: #2b2b2b;
     margin: 0;
     padding: 0 20px 40px 20px;
+    line-height: 1.6;
 }
 
-/* the menu at the top of every page */
+main {
+    width: 100%;
+}
+
+
+/* =========================
+   NAVIGATION MENU
+   ========================= */
+
 nav {
     background-color: #2b5d8c;
     padding: 14px;
     text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
-/* every image inside the menu is forced to the same height.
-   If your images still look different sizes, their WIDTHS are
-   different: go back to Excel and make every cell the same size. */
-nav img {
+nav a {
+    display: inline-block;
+    transition: transform 0.2s ease;
 }
-/* BANNER */
+
+nav a:hover {
+    transform: scale(1.08);
+}
+
+nav img {
+    height: 65px;
+    width: auto;
+    max-width: 150px;
+    object-fit: contain;
+    display: block;
+}
+
+
+/* =========================
+   WELCOME BANNER
+   ========================= */
+
 .blk-banner {
-    background-color: #2b5d8c;   /* change to your brand color */
+    background-color: #2b5d8c;
     color: white;
     text-align: center;
     padding: 60px 20px;
@@ -39,26 +75,48 @@ nav img {
     margin: 20px auto;
     max-width: 900px;
 }
-.blk-banner h2 { font-size: 40px; margin: 0 0 10px 0; }
-.blk-banner p { font-size: 20px; margin: 0 auto 24px auto; }
+
+.blk-banner h2 {
+    font-size: 40px;
+    margin: 0 0 10px 0;
+}
+
+.blk-banner p {
+    font-size: 20px;
+    margin: 0 auto 24px auto;
+}
+
 .blk-button {
     display: inline-block;
     background-color: white;
-    color: #2b5d8c;              /* same brand color */
+    color: #2b5d8c;
     padding: 12px 24px;
     border-radius: 8px;
     font-weight: bold;
     text-decoration: none;
+    transition: background-color 0.2s ease,
+                transform 0.2s ease;
 }
-/* CARDS */
+
+.blk-button:hover {
+    background-color: #e8e8e8;
+    transform: scale(1.05);
+}
+
+
+/* =========================
+   CONTENT CARDS
+   ========================= */
+
 .blk-cards {
     display: flex;
-    flex-wrap: wrap;             /* lets the cards stack on a phone */
+    flex-wrap: wrap;
     gap: 20px;
     justify-content: center;
     margin: 30px auto;
     max-width: 900px;
 }
+
 .blk-card {
     flex: 1 1 240px;
     background-color: white;
@@ -67,10 +125,27 @@ nav img {
     overflow: hidden;
     text-align: center;
 }
-.blk-card img { width: 100%; height: 160px; object-fit: cover; }
-.blk-card h3 { margin: 14px 0 6px 0; }
-.blk-card p { margin: 0 16px 18px 16px; }
-/* GALLERY */
+
+.blk-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    display: block;
+}
+
+.blk-card h3 {
+    margin: 14px 0 6px 0;
+}
+
+.blk-card p {
+    margin: 0 16px 18px 16px;
+}
+
+
+/* =========================
+   PHOTO GALLERY
+   ========================= */
+
 .blk-gallery {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
@@ -78,16 +153,35 @@ nav img {
     margin: 30px auto;
     max-width: 900px;
 }
-.blk-gallery figure { margin: 0; }
+
+.blk-gallery figure {
+    margin: 0;
+}
+
 .blk-gallery img {
     width: 100%;
     height: 180px;
-    object-fit: cover;           /* crops photos to the same shape */
+    object-fit: cover;
     border-radius: 10px;
+    display: block;
 }
-.blk-gallery figcaption { text-align: center; font-size: 15px; margin-top: 6px; }
-/* FAQ */
-.blk-faq { max-width: 600px; margin: 30px auto; }
+
+.blk-gallery figcaption {
+    text-align: center;
+    font-size: 15px;
+    margin-top: 6px;
+}
+
+
+/* =========================
+   FAQ SECTION
+   ========================= */
+
+.blk-faq {
+    max-width: 600px;
+    margin: 30px auto;
+}
+
 .blk-faq details {
     border: 2px solid #dddddd;
     border-radius: 10px;
@@ -95,5 +189,91 @@ nav img {
     margin-bottom: 10px;
     background-color: white;
 }
-.blk-faq summary { font-weight: bold; cursor: pointer; }
-.blk-faq p { margin: 10px 0 0 0; }
+
+.blk-faq summary {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.blk-faq p {
+    margin: 10px 0 0 0;
+}
+
+
+/* =========================
+   SHOWCASE SECTION
+   ========================= */
+
+.showcase {
+    max-width: 900px;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.showcase img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+
+/* =========================
+   FOOTER
+   ========================= */
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #555555;
+    font-size: 14px;
+}
+
+
+/* =========================
+   MOBILE FORMATTING
+   ========================= */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 0 10px 25px 10px;
+    }
+
+    nav {
+        gap: 10px;
+        padding: 12px 5px;
+    }
+
+    nav img {
+        height: 45px;
+        max-width: 100px;
+    }
+
+    .blk-banner {
+        padding: 40px 15px;
+    }
+
+    .blk-banner h2 {
+        font-size: 30px;
+    }
+
+    .blk-banner p {
+        font-size: 17px;
+    }
+
+    .blk-cards {
+        flex-direction: column;
+    }
+
+    .blk-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .blk-gallery img {
+        height: 140px;
+    }
+}
