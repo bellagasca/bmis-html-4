@@ -28,42 +28,6 @@ nav {
    If your images still look different sizes, their WIDTHS are
    different: go back to Excel and make every cell the same size. */
 nav img {
-    height: 50px;
-    margin: 4px;
-    vertical-align: middle;
-}
-
-/* no underline or border around the image links */
-nav a {
-    text-decoration: none;
-}
-
-h1 {
-    color: #2b5d8c;
-    text-align: center;
-    font-size: 40px;
-}
-
-p {
-    max-width: 600px;
-    margin: 20px auto;
-    font-size: 18px;
-    line-height: 1.5;
-}
-
-footer {
-    text-align: center;
-    font-size: 14px;
-    color: #777777;
-    margin-top: 40px;
-}
-.roommate-photo {
-  display: block;
-  width: 200px;
-  height: 250px;
-  object-fit: cover;
-  margin: 20px auto;
-  border: 2px solid black;
 }
 /* BANNER */
 .blk-banner {
