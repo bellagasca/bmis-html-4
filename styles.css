@@ -275,11 +275,33 @@ footer {
 
     .blk-gallery img {
         height: 140px;
-/* CENTER KONA PHOTOS */
+
+/* KONA PAGE */
+.blk-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.blk-card {
+    text-align: center;
+    padding: 15px;
+}
+
 .blk-card img.roommate-photo {
     display: block;
     width: 200px;
     height: 200px;
     object-fit: cover;
     margin: 15px auto;
+    border-radius: 10px;
+    border: 2px solid black;
 }
+
+.blk-card h3,
+.blk-card p {
+    text-align: center;
+}
+
