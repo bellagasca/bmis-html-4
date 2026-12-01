@@ -38,12 +38,38 @@
     </style>
 </nav>
 
+  /* GALLERY */
+.blk-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin: 30px auto;
+    max-width: 900px;
+}
+.blk-gallery figure { margin: 0; }
+.blk-gallery img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;           /* crops photos to the same shape */
+    border-radius: 10px;
+}
+.blk-gallery figcaption { text-align: center; font-size: 15px; margin-top: 6px; }
   
-<h1>Amy</h1>
-<p>🪦Here lies, Amy Laywell, a diehard lotus lover and ultimate hypewoman.🪦</p>
-       <img src="img/amy.jpg" alt="Amy" class="roommate-photo">
-<p> Amy Lynn, truly my best friend in the crazy college life. We have been through it all in the past year and I am so happy that I got to share my safe space with you. You are forever my partner in crime and I am so sad that we are going to have 3 months apart but I know that you are going to light Florence up with your spotaneity and ambition. Florence ain't ready for you, so go get 'em. </p>
-
+<!-- GALLERY: grid of photos with captions -->
+<div class="blk-gallery">
+    <figure>
+        <img src="img/sample-1.jpg" alt="Describe photo 1">
+        <figcaption>Move-in day</figcaption>
+    </figure>
+    <figure>
+        <img src="img/sample-2.jpg" alt="Describe photo 2">
+        <figcaption>Sunday dinner</figcaption>
+    </figure>
+    <figure>
+        <img src="img/sample-3.jpg" alt="Describe photo 3">
+        <figcaption>Game night</figcaption>
+    </figure>
+</div>
 <!-- Footer: fill in your name -->
 <footer>Built by Bella Gasca &middot; BMIS 235</footer>
 
