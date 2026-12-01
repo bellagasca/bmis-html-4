@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <!--
   Author: Bella Gasca
@@ -6,72 +7,59 @@
 -->
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="author" content="Bella Gasca">
-<title>Amy</title>
+    <meta charset="utf-8">
+    <meta name="author" content="Bella Gasca">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Picture Gallery</title>
 
-<!-- this one line connects the page to the stylesheet -->
-<link rel="stylesheet" href="styles.css">
+    <!-- Connects the page to the stylesheet -->
+    <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
-<!-- ===== MENU ============================================================
-     The menu is four links. Each link wraps an image instead of words.
-     Build it once on this page, check that every link works,
-     then copy the whole <nav> block and paste it over the menu on the
-     other three pages, so every page has the exact same menu.
-     ===================================================================== -->
-<nav>
-    <a href="index.html"><img src="img/home.png" alt="Home"></a>
-    <a href="kona.html"><img src="img/meetkona.png" alt="Kona"></a>
-    <a href="faq.html"><img src="img/faq.png" alt="FAQ"></a>
-    <a href="picturegallery.html"><img src="img/picturegallery.png" alt="Picture Gallery"></a>
-  <style>
-        .roommate-photo {
-  display: block;
-  width: 200px;
-  height: 250px;
-  object-fit: cover;
-  margin: 20px auto;
-  border: 2px solid black;
-}
-    </style>
-</nav>
+    <!-- MENU -->
+    <nav>
+        <a href="index.html">
+            <img src="img/home.png" alt="Home">
+        </a>
+        <a href="kona.html">
+            <img src="img/meetkona.png" alt="Kona">
+        </a>
+        <a href="faq.html">
+            <img src="img/faq.png" alt="FAQ">
+        </a>
+        <a href="picturegallery.html">
+            <img src="img/picturegallery.png" alt="Picture Gallery">
+        </a>
+    </nav>
 
-  /* GALLERY */
-.blk-gallery {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 16px;
-    margin: 30px auto;
-    max-width: 900px;
-}
-.blk-gallery figure { margin: 0; }
-.blk-gallery img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;           /* crops photos to the same shape */
-    border-radius: 10px;
-}
-.blk-gallery figcaption { text-align: center; font-size: 15px; margin-top: 6px; }
-  
-<!-- GALLERY: grid of photos with captions -->
-<div class="blk-gallery">
-    <figure>
-        <img src="img/sample-1.jpg" alt="Describe photo 1">
-        <figcaption>Move-in day</figcaption>
-    </figure>
-    <figure>
-        <img src="img/sample-2.jpg" alt="Describe photo 2">
-        <figcaption>Sunday dinner</figcaption>
-    </figure>
-    <figure>
-        <img src="img/sample-3.jpg" alt="Describe photo 3">
-        <figcaption>Game night</figcaption>
-    </figure>
-</div>
-<!-- Footer: fill in your name -->
-<footer>Built by Bella Gasca &middot; BMIS 235</footer>
+    <!-- PAGE TITLE -->
+    <section class="blk-banner">
+        <h2>Picture Gallery</h2>
+        <p>Some of our favorite memories!</p>
+    </section>
+
+    <!-- GALLERY -->
+    <div class="blk-gallery">
+        <figure>
+            <img src="img/sample-1.jpg" alt="Move-in day">
+            <figcaption>Move-in day</figcaption>
+        </figure>
+
+        <figure>
+            <img src="img/sample-2.jpg" alt="Sunday dinner">
+            <figcaption>Sunday dinner</figcaption>
+        </figure>
+
+        <figure>
+            <img src="img/sample-3.jpg" alt="Game night">
+            <figcaption>Game night</figcaption>
+        </figure>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>Built by Bella Gasca &middot; BMIS 235</footer>
 
 </body>
 </html>
