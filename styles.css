@@ -305,3 +305,7 @@ footer {
     text-align: center;
 }
 
+/* ADJUST BABY KONA PHOTO POSITION */
+.blk-gallery figure:nth-child(2) img {
+    object-position: center 30%;
+}
